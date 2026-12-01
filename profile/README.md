@@ -31,12 +31,12 @@
 
 ## Documentation & Governance
 
-* **Governance Model** - How technical decisions, roadmap direction, and repository maintenance are handled (BDFL).
-* **Contributing Guidelines** - Workflow, commit standards, and pull request rules for contributors.
+* **[Governance Model](../GOVERNANCE.md)** - How technical decisions, roadmap direction, and repository maintenance are handled (BDFL).
+* **[Contributing Guidelines](../CONTRIBUTING.md)** - Workflow, commit standards, and pull request rules for contributors.
 
 ## Community & Communication
 
-* **Discussions & Architecture:** Join our **GitHub Discussions** to propose features, report hardware compatibility, or ask questions.
+* **Discussions & Architecture:** Join our **[GitHub Discussions](https://github.com/orgs/Open-Charlotte-Pie/discussions)** to propose features, report hardware compatibility, or ask questions.
 
 ---
 
